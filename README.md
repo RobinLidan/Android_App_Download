@@ -9,4 +9,4 @@ one release per app version. This repository holds only the downloads, not the a
 | App | Latest |
 |---|---|
 | Arca Board | [V1.0.1](https://github.com/RobinLidan/Android_App_Download/releases/tag/arcaboard-v1.0.1) |
-| Auri Note (Cloud Edition) | [V1.B.4](https://github.com/RobinLidan/Android_App_Download/releases/tag/aurinote-v1.B.4) |
+| Auri Note (Cloud Edition) | [V1.B.5](https://github.com/RobinLidan/Android_App_Download/releases/tag/aurinote-v1.B.5) |
